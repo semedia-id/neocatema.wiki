@@ -5,7 +5,7 @@ Neocà was start from modified version of Gantry5 Hydrogen.
 
 ## SCSS files structure
 
-`.
+```.
    |-function
    |---common
    |-ncc
@@ -18,7 +18,7 @@ Neocà was start from modified version of Gantry5 Hydrogen.
    |---etc
    |---theme
    |---variations
-`
+```
 
 ## Grav Template
 
