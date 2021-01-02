@@ -4,10 +4,6 @@ Neocà started from a modified version of Gantry5 Hydrogen, packed with requirej
 
 Neocà also included some twig filters/functions inside their themes.
 
-## Workspace (Custome)
-
-I simplify the live editing of CSS and js inside 'workspace'. which you could add into chrome dev-tools. The workspace will need its own 'scss' and will compile independently outside the Gantry5 PHP-leafto scss compiler. 
-
 ## Utility Base CSS approach
 
 We strip and convert almost all variables into CSS-variables, and make many atomic rules for the CSS. So, 'pa-100',  'ml-50', or 'color-blue' will be fluently used like what you see in tailwind.css or tachyons.css.
@@ -72,7 +68,8 @@ workspace/
    |---particles
    |---etc
    |-css
-
-
-
 ```
+
+## Workspace (Custome)
+
+I simplify the live editing of CSS and js inside 'workspace'. which you could add into chrome dev-tools. The workspace will need its own 'scss' and will compile independently outside the Gantry5 PHP-leafto scss compiler. 
