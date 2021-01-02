@@ -32,6 +32,15 @@ Therefore container and content started with borders-zero (padding:0; margin:0; 
 
 ## Color Pallete
 
+We use HSL for colours for great feast-ability. SCSS generated 
+
+* 10 Step monochromatic, auto calculated as css-variables. (bg-d4 ... bg-l4, bg-n, bg-b, bg-w)
+* Complementary/ Compound (.bg-n, .bg-c0, .bg-c1, .bg-c2)
+* Tridiatic (.bg-t1, .bg-n, .bg-t2)
+* Analogous (.bg-a1, .bg-n, .bg-a2)
+
+
+
 ## Grav Template
 
 Neocà Template base on the Gantry5 nucleus engine, and being heavily modified.
