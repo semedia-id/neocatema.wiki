@@ -2,6 +2,12 @@
 
 Neocà started from a modified version of Gantry5 Hydrogen, packed with requirejs, prism, and gas. Twig templates and blueprints being remodeled and reshape as a new theme.
 
+Previous version of this theme, we create
+* [gaskeun](https://github.com/tacoen/gaskeun)
+* [noda](https://github.com/tacoen/gasnoda)
+
+Neocà was a new theme forked from them.
+
 Neocà also included some twig filters/functions inside their themes.
 
 ## SCSS files structure
