@@ -24,11 +24,25 @@ Neocà also included some twig filters/functions inside their themes.
 
 I simplify the live editing of CSS and js inside 'workspace'. which you could add into chrome dev-tools. The workspace will need its own 'scss' and will compile independently outside the Gantry5 PHP-leafto scss compiler. 
 
+## Utility Base CSS approach
+
+We strip and convert almost all variables into CSS-variables, and make many atomic rules for the CSS. So, 'pa-100',  'ml-50', or 'color-blue' will be fluently used like what you see in tailwind.css or tachyons.css.
+
+Therefore container and content started with borders-zero (padding:0; margin:0; border:none).
+
+## Color Pallete
+
 ## Grav Template
 
 Neocà Template base on the Gantry5 nucleus engine, and being heavily modified.
  
 Neocà enables you to put your site-specific templates and blueprints in the 'user' directory. Templates and blueprints on 'user' will be out-voted from the theme's templates.
 
-## Gantry Particles
+### Module pages
+
+We simplify the hydrogen module template into single Hero templates. 
+
+## Gantry5 Particles
+
+You will be in love with Gantry5 Particles in Neocà theme. 
 
