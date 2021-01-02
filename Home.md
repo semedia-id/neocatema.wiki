@@ -2,12 +2,6 @@
 
 Neocà started from a modified version of Gantry5 Hydrogen, packed with requirejs, prism, and gas. Twig templates and blueprints being remodeled and reshape as a new theme.
 
-Previous version of this theme, we create
-* [gaskeun](https://github.com/tacoen/gaskeun)
-* [noda](https://github.com/tacoen/gasnoda)
-
-Neocà was a new theme forked from them.
-
 Neocà also included some twig filters/functions inside their themes.
 
 ## SCSS files structure
@@ -38,14 +32,12 @@ Therefore container and content started with borders-zero (padding:0; margin:0; 
 
 ## Color Pallete
 
-We use HSL for colours for great feast-ability. SCSS generated 
+We use HSL for colors for great feast-ability. SCSS generated 
 
 * 10 Step monochromatic, auto calculated as css-variables. (bg-d4 ... bg-l4, bg-n, bg-b, bg-w)
 * Complementary/ Compound (.bg-n, .bg-c0, .bg-c1, .bg-c2)
 * Tridiatic (.bg-t1, .bg-n, .bg-t2)
 * Analogous (.bg-a1, .bg-n, .bg-a2)
-
-
 
 ## Grav Template
 
@@ -63,5 +55,12 @@ You will be in love with Gantry5 Particles in Neocà theme.
 
 ### Theme Dev / Documentation in Particles
 
-This particles will help you developed your own theme, verified the particles, and make a custome colors palete.
+This particle will help you developed your own theme, verified the particles, and make a custom color palette.
 
+## Note
+
+Previous version of this theme, we create
+* [gaskeun](https://github.com/tacoen/gaskeun)
+* [noda](https://github.com/tacoen/gasnoda)
+
+Neocà was a new theme forked from them.
