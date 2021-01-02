@@ -51,7 +51,7 @@ Neocà was a new theme forked from them.
 
 ## SCSS files structure
 
-```.
+```scss/
    |-function
    |---common
    |-ncc
@@ -64,4 +64,14 @@ Neocà was a new theme forked from them.
    |---etc
    |---theme
    |---variations
+   |---particles
+workspace/
+   |-js
+   |-scss
+   |---particles
+   |---etc
+   |-css
+
+
+
 ```
