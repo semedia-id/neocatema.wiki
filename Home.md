@@ -70,6 +70,6 @@ workspace/
    |-css
 ```
 
-## Workspace (Custome)
+### Workspace (Custome)
 
 I simplify the live editing of CSS and js inside 'workspace'. which you could add into chrome dev-tools. The workspace will need its own 'scss' and will compile independently outside the Gantry5 PHP-leafto scss compiler. 
