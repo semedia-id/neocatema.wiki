@@ -26,5 +26,9 @@ I simplify the live editing of CSS and js inside 'workspace'. which you could ad
 
 ## Grav Template
 
+Neocà Template base on the Gantry5 nucleus engine, and being heavily modified.
+ 
+Neocà enables you to put your site-specific templates and blueprints in the 'user' directory. Templates and blueprints on 'user' will be out-voted from the theme's templates.
+
 ## Gantry Particles
 
