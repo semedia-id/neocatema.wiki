@@ -4,22 +4,6 @@ Neocà started from a modified version of Gantry5 Hydrogen, packed with requirej
 
 Neocà also included some twig filters/functions inside their themes.
 
-## SCSS files structure
-
-```.
-   |-function
-   |---common
-   |-ncc
-   |---configuration
-   |---function
-   |---gantry
-   |---utilities
-   |-tema
-   |---colours
-   |---etc
-   |---theme
-   |---variations
-```
 ## Workspace (Custome)
 
 I simplify the live editing of CSS and js inside 'workspace'. which you could add into chrome dev-tools. The workspace will need its own 'scss' and will compile independently outside the Gantry5 PHP-leafto scss compiler. 
@@ -55,7 +39,7 @@ You will be in love with Gantry5 Particles in Neocà theme.
 
 ### Theme Dev / Documentation in Particles
 
-This particle will help you developed your own theme, verified the particles, and make a custom color palette.
+These Particles will help you developed your own theme, verified the particles, and make a custom color palette.
 
 ## Note
 
@@ -64,3 +48,20 @@ Previous version of this theme, we create
 * [noda](https://github.com/tacoen/gasnoda)
 
 Neocà was a new theme forked from them.
+
+## SCSS files structure
+
+```.
+   |-function
+   |---common
+   |-ncc
+   |---configuration
+   |---function
+   |---gantry
+   |---utilities
+   |-tema
+   |---colours
+   |---etc
+   |---theme
+   |---variations
+```
