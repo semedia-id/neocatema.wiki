@@ -19,7 +19,7 @@
     {%- set offcanvas = segment -%}
 {% endfor -%}
 
-{# notes: offcanvas is special in gantry ------- #}
+{# --- notes: offcanvas is special in gantry #}
 
 {%- set page_offcanvas %}
     {% block page_offcanvas %}
@@ -31,6 +31,8 @@
 
 {%- set page_offcanvas = page_offcanvas|trim ?: '' %}
 
+{# --- notes: other than offcanvas #}
+
 {%- set page_layout %}
     {% block page_layout %}
     {% for segment in segments if segment.type != 'offcanvas' %}
@@ -41,64 +43,68 @@
 
 {%- set page_top %}
 
-	{% if gantry.config.page.body.layout.sections == 2 %}<div class='g-container pages'>{% endif %}
+    {# --- notes: if layout == boxed #}
+    {% if gantry.config.page.body.layout.sections == 2 %}<div class='g-container pages'>{% endif %}
 
     {% block page_top %}
     {% endblock %}
     {{ gantry.document.getHtml('top')|join("\n")|raw }}
+
 {% endset -%}
 
 {%- set page_bottom %}
     {% block page_bottom %}
     {% endblock %}
     {{ gantry.document.getHtml('bottom')|join("\n")|raw }}
-	{% if gantry.config.page.body.layout.sections == 2 %}</div>{% endif %}
+
+    {# --- notes: if layout == boxed #}
+    {% if gantry.config.page.body.layout.sections == 2 %}</div>{% endif %}
+
 {% endset -%}
 
 {%- set body_top %}
     {% block body_top %}
     {% endblock %}
     {{ gantry.document.getHtml('body_top')|join("\n")|raw }}
-	<noscript>Hi! You need to enable JavaScript for this website.</noscript>
+    {# --- notes: added #}
+    <noscript>Hi! You need to enable JavaScript for this website.</noscript>
 {% endset -%}
 
 {%- set body_bottom %}
     {% block body_bottom %}
     {% endblock %}
     {{ gantry.document.getHtml('body_bottom')|join("\n")|raw }}
-
-	<div class='modal-layer'></div>
-
+    {# --- notes: added #}
+    <div class='modal-layer'></div>
 {% endset -%}
 
-{# Head and footer needs to come last because of any of the above blocks may have CSS or JavaScript in them #}
+{# --- notes: Head and footer needs to come last because of any of the above blocks may have CSS or JavaScript in them #}
 
-	{%- do gantry.document.addScript(url('gantry-assets://js/module.min.js'), 10) -%}
-	{%- do gantry.document.addScript(url('gantry-assets://js/main.js'), 10, 'footer') -%}
+{%- do gantry.document.addScript(url('gantry-assets://js/module.min.js'), 10) -%}
+{%- do gantry.document.addScript(url('gantry-assets://js/main.js'), 10, 'footer') -%}
 
-	{% if gantry.config.get('styles.option.animate_css') -%}
-		{%- do gantry.document.addStyle(url('gantry-assets://vendors/animate.min.css')) -%}
-	{% endif %}
+{% if gantry.config.get('styles.option.animate_css') -%}
+	{%- do gantry.document.addStyle(url('gantry-assets://vendors/animate.min.css')) -%}
+{% endif %}
 
-	{%- do gantry.document.addStyle(url('gantry-assets://css/ncc-icon.css')) -%}
+{%- do gantry.document.addStyle(url('gantry-assets://css/ncc-icon.css')) -%}
 
-	{% if gantry.config.get('styles.option.devinchrome') -%}
-		{%- do gantry.document.addStyle(url('gantry-assets://workspace/css/custom.css')) -%}
-		{%- do gantry.document.addScript(url('gantry-assets://workspace/js/script.js'), 10, 'footer') -%}
-	{% endif %}
+{% if gantry.config.get('styles.option.devinchrome') -%}
+	{%- do gantry.document.addStyle(url('gantry-assets://workspace/css/custom.css')) -%}
+	{%- do gantry.document.addScript(url('gantry-assets://workspace/js/script.js'), 10, 'footer') -%}
+{% endif %}
 
-	{%-set inline_js %}
-	var disable_scheme = {{ (gantry.config.get('styles.option.disable_scheme') ? 'true': 'false')|raw }};
-	var gn_media_breakpoint = {
-		'wide':{{ 16*gantry.config.get('styles.breakpoints.large-desktop-container')|number_format }},
-		'desktop':{{ 16*gantry.config.get('styles.breakpoints.desktop-container')|number_format}},
-		'tablet':{{ 16*gantry.config.get('styles.breakpoints.tablet-container')|number_format}},
-		'mobile':{{ 16*gantry.config.get('styles.breakpoints.large-mobile-container')|number_format}}
-	};
-	{% endset -%}
+{%-set inline_js %}
+var disable_scheme = {{ (gantry.config.get('styles.option.disable_scheme') ? 'true': 'false')|raw }};
+var gn_media_breakpoint = {
+	'wide':{{ 16*gantry.config.get('styles.breakpoints.large-desktop-container')|number_format }},
+	'desktop':{{ 16*gantry.config.get('styles.breakpoints.desktop-container')|number_format}},
+	'tablet':{{ 16*gantry.config.get('styles.breakpoints.tablet-container')|number_format}},
+	'mobile':{{ 16*gantry.config.get('styles.breakpoints.large-mobile-container')|number_format}}
+};
+{% endset -%}
 
-	{% do gasvara('inline_js',inline_js|stripper(true)) %}
-
+{% do gasvara('inline_js',inline_js|stripper(true)) %}
 
 {%- set page_head %}
     {% block page_head -%}
@@ -114,6 +120,9 @@
 
     {{ gantry.debugger.render()|raw }}
 {% endset -%}
+
+{# --- notes: render start here #}
+
 {%- block page -%}
 <!DOCTYPE {{ gantry.config.page.doctype|default('html')|raw }}>
 <html {{ gantry.page.htmlAttributes|raw }}>
@@ -126,23 +135,24 @@
 		'g-style-' ~ gantry.theme.preset]
 	})|raw }}>
 
-        {{ gantry.config.page.body.body_top|raw }}
+    {{ gantry.config.page.body.body_top|raw }}
 
-        {{ body_top|raw }}
-        {{ page_offcanvas|raw }}
+    {{ body_top|raw }}
+    {{ page_offcanvas|raw }}
 
-		<div id="g-page-surround">
-            {{ page_top|raw }}
-            {{ page_layout|raw }}
-            {{ page_bottom|raw }}
-        </div>
-        {{ body_bottom|raw }}
-        {{ page_footer|raw }}
+    <div id="g-page-surround">
+    {{ page_top|raw }}
+    {{ page_layout|raw }}
+    {{ page_bottom|raw }}
+    </div>
+    
+    {{ body_bottom|raw }}
+    {{ page_footer|raw }}
+    
+    {{ gantry.config.page.body.body_bottom|raw }}
 
-		{{ gantry.config.page.body.body_bottom|raw }}
-
-	</body>
-    {%- endblock %}
+    </body>
+{%- endblock %}
 
 <script>{{ config.gas.inline_js|sort|join('\n')|stripper(true)|raw }}</script>
 
