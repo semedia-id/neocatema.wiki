@@ -27,6 +27,8 @@ Neocà Template base on the Gantry5 nucleus engine, and being heavily modified.
  
 Neocà enables you to put your site-specific templates and blueprints in the 'user' directory. Templates and blueprints on 'user' will be out-voted from the theme's templates.
 
+Templates are designed for [Gantry5 Layout](Gantry-Layout).
+
 ### Module pages
 
 We simplify the hydrogen module template into single [Hero templates](https://github.com/tacoen/neocatema/blob/master/templates/modular/hero.html.twig). 
