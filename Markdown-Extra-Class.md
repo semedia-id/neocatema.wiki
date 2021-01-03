@@ -1,6 +1,8 @@
-# Adding class to markdown element
+# Markdown Extra Class
 
 Note: Please enable Markdown extra in your Grav site-wide configurations.
+
+### How to add class to markdown element
 
 ```
 ## page title{.border-b .mx-100 .py-100}
