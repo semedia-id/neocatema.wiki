@@ -1,6 +1,6 @@
 Note: Please enable Markdown extra in your Grav site-wide configurations.
 
-### How to add class to markdown element
+### How to add class to markdown element?
 
 ### Grav content:
 
