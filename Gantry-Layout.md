@@ -7,3 +7,10 @@ Ref: [Gantry5 Recommended Workflow](https://www.inspiretheme.com/blog/tutorials/
 
 ##  Gantry in Neocatema
 
+![gantry layout](gantry1.png)
+
+![gantry section](gantry-section.png)
+
+![gantry responsive](gantry-responsive.png)
+
+![gantry hack](gantry-hack.png)
