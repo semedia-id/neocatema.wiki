@@ -20,5 +20,5 @@ Note: Please enable Markdown extra in your Grav site-wide configurations.
 ```
 
 #### References: 
-[_margin-padding.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_margin-padding.scss)
-[_border.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_border.scss)
+* [_margin-padding.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_margin-padding.scss)
+* [_border.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_border.scss)
