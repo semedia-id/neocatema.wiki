@@ -21,6 +21,37 @@ Syntax: `filedir([relative_path_to_root],[pattern])`
 {% endfor %}
 ```
 
-* fileget
-* randomwords
-* gasvara
+#### fileget
+
+Syntax: `fileget([filename])'
+
+``` twig
+{% set content = fileget('/user/themes/neoca/particles/tema/file.txt') %}
+
+{{ content|markdown|raw }}
+
+```
+#### randomwords
+
+syntax: `{{ randomwords([count]) }}`
+
+#### gasvara
+
+Put string to `config.gas`
+
+Syntax: `gasvara([where],[string])`
+
+You can output this array by
+
+``{{ config.gas.where|print_r }}```
+
+
+``` twig
+{% set module_injectjs = module_injectjs ~ "ncc_construct_pallete('#"~id~"');" %}
+{% do gasvara('inline_js',module_injectjs) %}
+
+{# output #}
+
+{{ config.gas.inline_js|sort|join('\n')|stripper|raw }}
+
+```
