@@ -6,6 +6,7 @@ Syntax: `stripper([text],[compress])`
 
 Strip empty lines, trailing spaces, leading spaces.
 
+| --- | --- |
 | text | string |
 | compress | boolean |
 
