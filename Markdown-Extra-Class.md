@@ -19,4 +19,6 @@ Note: Please enable Markdown extra in your Grav site-wide configurations.
 <div class="pa-100">Amet congue suspendisse mattis ...</div>
 ```
 
-See: [_margin-padding.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_margin-padding.scss)
+#### References: 
+[_margin-padding.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_margin-padding.scss)
+[_border.scss](https://github.com/tacoen/neocatema/blob/master/scss/ncc/utilities/_border.scss)
