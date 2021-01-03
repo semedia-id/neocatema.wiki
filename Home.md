@@ -29,7 +29,7 @@ Neocà enables you to put your site-specific templates and blueprints in the 'us
 
 ### Module pages
 
-We simplify the hydrogen module template into single Hero templates. 
+We simplify the hydrogen module template into single [Hero templates](https://github.com/tacoen/neocatema/blob/master/templates/modular/hero.html.twig). 
 
 ## Gantry5 Particles
 
