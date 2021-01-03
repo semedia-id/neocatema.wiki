@@ -2,7 +2,7 @@
 
 Neocà started from a modified version of Gantry5 Hydrogen, packed with requirejs, prism, and gas. Twig templates and blueprints being remodeled and reshape as a new theme.
 
-Neocà also included some twig filters/functions inside their themes.
+Neocà also included some twig [filters/functions](functions_list) inside their themes.
 
 ## Utility Base CSS approach
 
