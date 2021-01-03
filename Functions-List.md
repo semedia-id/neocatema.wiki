@@ -41,9 +41,7 @@ Put string to `config.gas`
 
 Syntax: `gasvara([where],[string])`
 
-You can output this array by
-
-``{{ config.gas.where|print_r }}```
+You can output this array by `{{ config.gas.where|print_r }}`
 
 
 ``` twig
