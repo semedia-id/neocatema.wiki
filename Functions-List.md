@@ -2,12 +2,16 @@
 
 #### stripper
 
+Syntax: `stripper([text],[compress])`
+
 Strip empty lines, trailing spaces, leading spaces.
+
+| text | string |
+| compress | boolean |
 
 ``` twig
 {% set multiline = 'what are worldwide web' %}
-
-{{ multiline|stripper }}
+{{ multiline|stripper(true) }}
 ```
 
 ### Functions
