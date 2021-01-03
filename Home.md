@@ -10,7 +10,7 @@ We strip and convert almost all variables into CSS-variables, and make many atom
 
 Therefore container and content started with borders-zero (padding:0; margin:0; border:none).
 
-See how you can use this in [Markdown](markdown-css-util).
+See how you can use this in [Markdown](Markdown-Extra-Class).
 
 ## Color Pallete
 
