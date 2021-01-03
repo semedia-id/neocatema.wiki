@@ -19,16 +19,14 @@
     {%- set offcanvas = segment -%}
 {% endfor -%}
 
+{# notes: offcanvas is special in gantry ------- #}
+
 {%- set page_offcanvas %}
     {% block page_offcanvas %}
-
 	{% if offcanvas %}
-		{% include 'layout/' ~ offcanvas.type ~ '.html.twig' with {
-			'segment': offcanvas
-		} -%}
-    {% endif %}
-
-	{% endblock %}
+	   {% include 'layout/' ~ offcanvas.type ~ '.html.twig' with {'segment': offcanvas} -%}
+        {% endif %}
+    {% endblock %}
 {% endset -%}
 
 {%- set page_offcanvas = page_offcanvas|trim ?: '' %}
@@ -36,8 +34,7 @@
 {%- set page_layout %}
     {% block page_layout %}
     {% for segment in segments if segment.type != 'offcanvas' %}
-        {% include 'layout/' ~ segment.type ~ '.html.twig' with {
-			'segments': segment.children } %}
+        {% include 'layout/' ~ segment.type ~ '.html.twig' with { 'segments': segment.children } %}
     {% endfor %}
     {% endblock %}
 {% endset -%}
