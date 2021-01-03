@@ -1,7 +1,5 @@
 # Neocàtema Wiki
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fgjbae1212%2Fhit-counter)](https://hits.seeyoufarm.com)                    
-
 Neocà started from a modified version of Gantry5 Hydrogen, packed with requirejs, prism, and gas. Twig templates and blueprints being remodeled and reshape as a new theme.
 
 Neocà also included some twig [filters/functions](functions-list) inside their themes.
