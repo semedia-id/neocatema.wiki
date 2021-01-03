@@ -1,4 +1,4 @@
-#Adding class to markdown element
+# Adding class to markdown element
 
 Note: Please enable Markdown extra in your Grav site-wide configurations.
 
