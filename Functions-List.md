@@ -1,6 +1,14 @@
 ### Filters
 
-* stripper
+#### stripper
+
+Strip empty lines, trailing spaces, leading spaces.
+
+``` twig
+{% set multiline = 'what are worldwide web' %}
+
+{{ multiline|stripper }}
+```
 
 ### Functions
 
@@ -37,7 +45,7 @@ syntax: `{{ randomwords([count]) }}`
 
 #### gasvara
 
-Put string to `config.gas`
+Put string to `config. gas`
 
 Syntax: `gasvara([where],[string])`
 
