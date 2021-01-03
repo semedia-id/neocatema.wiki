@@ -41,6 +41,8 @@ You will be in love with Gantry5 Particles in Neocà theme.
 
 These Particles will help you developed your own theme, verified the particles, and make a custom color palette.
 
+![neoca theme-dev](theme-dev.png)
+
 ## Note
 
 Previous version of this theme, we create
