@@ -11,6 +11,7 @@ Ref: [Gantry5 Recommended Workflow](https://www.inspiretheme.com/blog/tutorials/
 
 ![gantry section](gantry-section.png)
 
+![gantry hack](gantry-hack.png)
+
 ![gantry responsive](gantry-responsive.png)
 
-![gantry hack](gantry-hack.png)
