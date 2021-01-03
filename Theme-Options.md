@@ -1,6 +1,10 @@
+### Tidy HTML Output 
+
+Check tidy HTML output, to strip leading/trailing spaces of your HTML code. The outputs were usually messy and not pretty.
+
 ### Owner
 
-Owner will add `<meta name="owner">` to the html header. It's a readonly by defaults. and you can edit it in 'blueprint.yaml' of this theme by fill the 'default'. To made this editable, remove the `readonly` field.
+Owner will add `<meta name="owner">` to the HTML header. It's a read-only by default. and you can edit it in 'blueprint. YAML' of this theme by fill the 'default'. To make this editable, remove the `readonly` field.
 
 ``` yaml
     owner:
