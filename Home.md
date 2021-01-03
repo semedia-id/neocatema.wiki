@@ -35,6 +35,8 @@ We simplify the hydrogen module template into single [Hero templates](https://gi
 
 You will be in love with Gantry5 Particles in Neocà theme. 
 
+![neoca particles](neoca-particles-1.png)
+
 ### Theme Dev / Documentation in Particles
 
 These Particles will help you developed your own theme, verified the particles, and make a custom color palette.
