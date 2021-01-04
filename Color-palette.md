@@ -2,14 +2,6 @@ These pages will explain how the color palette works and defined in Neocàtema.
 
 ![color-chart](color-chart.png)
 
-* `#color-184` is constructed stylesheet from #c2b (N).
-* df and if is steping-values ranged from (5% to 95%). So Every color had different stepping-values
-  * df = (N ligtness - 5%) / 5
-  * uf = (95% - N ligtness) / 5
-* w(white) is the whiteness level(97%), of course, the white is when lightness level = 100%, and the black is 0%
-* b(black) is the blackness level(3%)
-* t(text) value were determined by the level of N lightness, You could use `.auto-text-color` to make it automatically use `var(--b)` or `var(--w)` by recalculated the current lightness level
-
 ``` css
 #color-184 {
     --h: 306;
@@ -23,5 +15,15 @@ These pages will explain how the color palette works and defined in Neocàtema.
     --t: var(--w);
 }
 ```
+
+To use this palette, please include `.hsl-pal` in element class, and set `--color:` value. (hex-color-code, RGB, or others)
+
+* `#color-184` is constructed stylesheet from #c2b (N).
+* df and if is stepping-values ranged from (5% to 95%). So Every color had different stepping-values
+  * df = (N ligtness - 5%) / 5
+  * uf = (95% - N ligtness) / 5
+* w(white) is the whiteness level(97%), of course, the white is when lightness level = 100%, and the black is 0%
+* b(black) is the blackness level(3%)
+* t(text) value were determined by the level of N lightness, You could use `.auto-text-color` to make it automatically use `var(--b)` or `var(--w)` by recalculated the current lightness level
 
 
