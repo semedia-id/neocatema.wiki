@@ -35,3 +35,29 @@ To use this palette, please include `.hsl-pal` in element class, and set `--colo
 * Compound schemes (aka Split Complementary) are almost the same as complementary schemes. Instead of using colors that are opposites, it uses colors on both sides of the opposite hue. (hue + 210, hue + 150)
 * Triadic schemes are made up of hues equally spaced around the color wheel.( hue + 120, hue - 120 )
 
+
+### hsl-pal classes
+
+``` css
+.hsl-pal {
+    --c-d4: hsl(var(--h), var(--s), calc(var(--l) + (-5 * var(--df))));
+    --c-d3: hsl(var(--h), var(--s), calc(var(--l) + (-4 * var(--df))));
+    --c-d2: hsl(var(--h), var(--s), calc(var(--l) + (-3 * var(--df))));
+    --c-d1: hsl(var(--h), var(--s), calc(var(--l) + (-2 * var(--df))));
+    --c-d: hsl(var(--h), var(--s), calc(var(--l) + (-1 * var(--df))));
+    --c-l: hsl(var(--h), var(--s), calc(var(--l) + (1 * var(--uf))));
+    --c-l1: hsl(var(--h), var(--s), calc(var(--l) + (2 * var(--uf))));
+    --c-l2: hsl(var(--h), var(--s), calc(var(--l) + (3 * var(--uf))));
+    --c-l3: hsl(var(--h), var(--s), calc(var(--l) + (4 * var(--uf))));
+    --c-l4: hsl(var(--h), var(--s), calc(var(--l) + (5 * var(--uf))));
+    --c-a1: hsl(calc(var(--h) + 30), var(--s), var(--l));
+    --c-a2: hsl(calc(var(--h) - 30), var(--s), var(--l));
+    --c-c0: hsl(calc(var(--h) + 180), var(--s), var(--l));
+    --c-c1: hsl(calc(var(--h) + 210), var(--s), var(--l));
+    --c-c2: hsl(calc(var(--h) + 150), var(--s), var(--l));
+    --c-t1: hsl(calc(var(--h) + 120), var(--s), var(--l));
+    --c-t2: hsl(calc(var(--h) - 120), var(--s), var(--l));
+    --c-ac: hsla(calc(var(--h) + 180), var(--s), var(--l), .2);
+    --c-ho: hsla(calc(var(--h) + 180), var(--s), var(--l), .4);
+}
+```
