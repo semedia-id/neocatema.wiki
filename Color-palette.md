@@ -1,4 +1,4 @@
-These pages will explain how the color palette works and defined in neocatema.
+These pages will explain how the color palette works and defined in Neocàtema.
 
 ![color-chart](color-chart.png)
 
