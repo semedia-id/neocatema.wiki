@@ -14,12 +14,14 @@ See how you can use this in [Markdown](Markdown-Extra-Class).
 
 ## Color Pallete
 
-We use HSL for colors for great feast-ability. SCSS generated 
+We use HSL for colors for great feast-ability. SCSS generated.
 
 * 10 Step monochromatic, auto calculated as css-variables. (bg-d4 ... bg-l4, bg-n, bg-b, bg-w)
 * Complementary/ Compound (.bg-n, .bg-c0, .bg-c1, .bg-c2)
 * Tridiatic (.bg-t1, .bg-n, .bg-t2)
 * Analogous (.bg-a1, .bg-n, .bg-a2)
+
+[How it works?](Color-Palette)
 
 ## Grav Template
 
