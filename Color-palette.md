@@ -2,7 +2,7 @@ These pages will explain how the color palette works and defined in neocatema.
 
 ![color-chart](color-chart.png)
 
-`#color-184` is constructed stylesheet from "<span style='color:#c2b'>#c2b</span>" (entries)
+`#color-184` is constructed stylesheet from <span style="color:#c2b">#c2b</span> (entries)
 
 ``` css
 #color-184 {
