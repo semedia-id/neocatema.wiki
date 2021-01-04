@@ -1,5 +1,7 @@
 These pages will explain how the color palette works and defined in Neocàtema.
 
+## Monochromatic
+
 ![color-chart](color-chart.png)
 
 ``` css
@@ -26,4 +28,10 @@ To use this palette, please include `.hsl-pal` in element class, and set `--colo
 * b(black) is the blackness level(3%)
 * t(text) value were determined by the level of N lightness, You could use `.auto-text-color` to make it automatically use `var(--b)` or `var(--w)` by recalculated the current lightness level
 
+## Theoretical
+
+* Analogous color schemes are created by using colors that are next to each other on the color wheel. (hue + 30, hue - 30)
+* Complementary schemes are created by combining colors from opposite sides of the color wheel. (hue + 180)
+* Compound schemes (aka Split Complementary) are almost the same as complementary schemes. Instead of using colors that are opposites, it uses colors on both sides of the opposite hue. (hue + 210, hue + 150)
+* Triadic schemes are made up of hues equally spaced around the color wheel.( hue + 120, hue - 120 )
 
