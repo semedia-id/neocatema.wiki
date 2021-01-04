@@ -2,7 +2,12 @@ These pages will explain how the color palette works and defined in Neocàtema.
 
 ![color-chart](color-chart.png)
 
-`#color-184` is constructed stylesheet from <span style="color:#c2b">#c2b</span> (entries)
+* `#color-184` is constructed stylesheet from #c2b (N).
+* df and if is steping-values ranged from (5% to 95%). So Every colour had a different steping-values
+  * df = (n_ligtness - 5%) / 5
+  * uf = (95% - n_ligtness) / 5
+* w(white) is the whiteness level(97%), of course, the white is when lightness level = 100%, and the black is 0%
+* b(black) is the blackness level(3%)
 
 ``` css
 #color-184 {
