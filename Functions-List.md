@@ -1,3 +1,10 @@
+In usage
+
+```
+pop: {{ popularity('monthly')|raw  }}
+{{ fileget(page.path()~"/coba.txt")|raw }}
+```
+
 ### Filters
 
 #### stripper
