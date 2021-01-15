@@ -16,11 +16,11 @@ By default, streams have been configured like this:
 * config:// - configuration folder. e.g. environment://config/, user://config/, system://config/
 * plugins:// - plugins folder. e.g. user://plugins/
 * themes:// - current theme. e.g. user://themes/
-theme:// - current theme. e.g. themes://antimatter/
-languages:// - languages folder. e.g. environment://languages/, user://languages/, system://languages/
-user-data:// - data folder. e.g. user/data/
-system:// - system folder. e.g. system/
-cache:// - cache folder. e.g. cache/, images/
-log:// - log folder. e.g. logs/
-backup:// - backup folder. e.g. backups/
-tmp:// - temporary folder. e.g. tmp/
+* theme:// - current theme. e.g. themes://antimatter/
+* languages:// - languages folder. e.g. environment://languages/, user://languages/, system://languages/
+* user-data:// - data folder. e.g. user/data/
+* system:// - system folder. e.g. system/
+* cache:// - cache folder. e.g. cache/, images/
+* log:// - log folder. e.g. logs/
+* backup:// - backup folder. e.g. backups/
+* tmp:// - temporary folder. e.g. tmp/
